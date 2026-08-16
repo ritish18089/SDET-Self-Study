@@ -1,0 +1,48 @@
+Status Code: 200
+
+Headers
+date: Mon, 03 Aug 2026 10:53:41 GMT
+content-type: application/json; charset=utf-8
+transfer-encoding: chunked
+connection: keep-alive
+access-control-allow-origin: *
+cache-control: public, max-age=14400, s-maxage=60
+cdn-cache-control: max-age=60
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+etag: W/"309-xht0adi+2R3nyR08DqinqzlyEM0"
+nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+origin-agent-cluster: ?1
+ratelimit-limit: 20
+ratelimit-policy: 20;w=60
+ratelimit-remaining: 19
+ratelimit-reset: 60
+referrer-policy: strict-origin-when-cross-origin
+report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=3klvniyb7fFducMhQpyPfODUrr4PNtIssU47JJFPA28%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1785753095"}],"max_age":3600}
+reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=3klvniyb7fFducMhQpyPfODUrr4PNtIssU47JJFPA28%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1785753095"
+server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains
+via: 1.1 heroku-router
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: DENY
+x-permitted-cross-domain-policies: none
+x-powered-by: ReqRes.in - Deploy backends in 30 seconds
+x-ratelimit-limit: 250
+x-ratelimit-remaining: 125
+x-ratelimit-reset: 1785801600
+x-reqres-docs: https://reqres.in
+x-reqres-message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+x-reqres-templates: https://app.reqres.in/templates
+x-reqres-tip: Add real user auth to your app with magic codes - reqres.in/docs
+x-reqres-trial: true
+x-reqres-trial-days-remaining: 0
+x-reqres-trial-expires: 2026-07-22T17:37:08.935Z
+x-reqres-upgrade: https://app.reqres.in/upgrade
+x-request-id: 6c244f8a-b162-6468-4943-426dbd92ee33
+x-robots-tag: noindex, nofollow
+x-xss-protection: 0
+cf-cache-status: REVALIDATED
+content-encoding: br
+cf-ray: a254c7ae8fa37f47-MAA

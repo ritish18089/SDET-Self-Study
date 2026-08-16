@@ -1,0 +1,4 @@
+Status Code: 400
+{
+    "error": "Missing password"
+}

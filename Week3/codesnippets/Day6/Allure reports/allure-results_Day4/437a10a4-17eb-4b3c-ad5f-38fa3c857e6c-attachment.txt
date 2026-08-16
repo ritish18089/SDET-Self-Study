@@ -1,0 +1,5 @@
+
+Status Code: 400
+{
+    "error": "Note: Only defined users succeed registration"
+}
